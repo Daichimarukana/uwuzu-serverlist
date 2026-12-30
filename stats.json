@@ -1,6 +1,6 @@
 {
   "all_user": 23,
-  "all_ueuse": 130,
+  "all_ueuse": 132,
   "all_server": 4,
   "servers": [
     {
@@ -36,7 +36,7 @@
           "account_migration": true,
           "usage": {
             "users": 23,
-            "ueuse": 130
+            "ueuse": 132
           }
         },
         "software": {
